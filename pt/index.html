@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Monitor de infraestrutura: simulador de anomalias de CPU | Zion Tech Group</title><meta name="description" content="Compare uma leitura de CPU com uma linha de base histórica. É uma demonstração estatística local, não monitoramento em tempo real nem diagnóstico por IA."><link rel="canonical" href="https://ziontechgroup.com/ai-infrastructure-monitor/pt/">
+<link rel="alternate" hreflang="en" href="https://ziontechgroup.com/ai-infrastructure-monitor/">
+<link rel="alternate" hreflang="pt-BR" href="https://ziontechgroup.com/ai-infrastructure-monitor/pt/">
+<link rel="alternate" hreflang="es" href="https://ziontechgroup.com/ai-infrastructure-monitor/es/">
+<link rel="alternate" hreflang="fr" href="https://ziontechgroup.com/ai-infrastructure-monitor/fr/">
+<link rel="alternate" hreflang="de" href="https://ziontechgroup.com/ai-infrastructure-monitor/de/"><link rel="alternate" hreflang="x-default" href="https://ziontechgroup.com/ai-infrastructure-monitor/">
+<link rel="stylesheet" href="/ai-infrastructure-monitor/assets/monitor.css"><script defer src="/ai-infrastructure-monitor/assets/monitor.js"></script></head><body>
+<a class="skip" href="#main">Ir ao simulador</a><header><nav><a href="/pt/">Página inicial Zion</a><a href="/zion-app-network/projects-pt.html#p-ai-infrastructure-monitor">Explorar a rede de apps</a></nav>
+<nav aria-label="Idiomas"><a href="/ai-infrastructure-monitor/" lang="en" hreflang="en">English</a>
+<a href="/ai-infrastructure-monitor/pt/" lang="pt-BR" hreflang="pt-BR" aria-current="page">Português</a>
+<a href="/ai-infrastructure-monitor/es/" lang="es" hreflang="es">Español</a>
+<a href="/ai-infrastructure-monitor/fr/" lang="fr" hreflang="fr">Français</a>
+<a href="/ai-infrastructure-monitor/de/" lang="de" hreflang="de">Deutsch</a></nav></header>
+<main id="main" tabindex="-1"><h1>Monitor de infraestrutura: simulador de anomalias de CPU</h1><p>Compare uma leitura de CPU com uma linha de base histórica. É uma demonstração estatística local, não monitoramento em tempo real nem diagnóstico por IA.</p>
+<noscript><p>Ative JavaScript para calcular; o exemplo e a navegação continuam disponíveis sem ele.</p></noscript><form id="monitor" novalidate hidden><fieldset><legend>Medições de exemplo</legend><div class="fields">
+<label for="average">Média histórica da CPU (%)<input id="average" type="number" min="0" max="100" step="any" required value="45"></label>
+<label for="current">CPU atual (%)<input id="current" type="number" min="0" max="100" step="any" required value="92"></label>
+<label for="deviation">Desvio padrão (pontos percentuais)<input id="deviation" type="number" min="0" step="any" required value="8"></label></div>
+<div class="actions"><button type="submit">Calcular desvio</button><button type="reset">Restaurar exemplo</button></div>
+<output id="result" aria-label="Resultado" aria-live="polite" aria-atomic="true" for="average current deviation" hidden></output></fieldset></form>
+<p id="labels" hidden data-low="Dentro da faixa ilustrativa" data-watch="Revisar o desvio" data-high="Desvio incomum — investigar" data-invalid="Informe duas porcentagens de CPU de 0 a 100 e um desvio padrão positivo e finito."></p>
+<section><h2>Medições de exemplo</h2><p>Exemplo: média de 45%, CPU atual de 92% e desvio de 8 pontos resultam em z = 5,875. Valores negativos indicam queda e positivos indicam aumento. O módulo de z acima de 3 sinaliza desvio incomum; acima de 2 merece revisão.</p><p><code>z = (current − average) / σ</code></p><p>Os valores permanecem no navegador. Não insira dados operacionais confidenciais.</p></section>
+<section><h2>Próxima etapa</h2><p>Compare o alerta com logs, capacidade e mudanças recentes. Defina um responsável e verifique as evidências antes de agir. A ferramenta não conecta sistemas, não correlaciona implantações nem inicia mudanças.</p><h2>Recursos relacionados</h2><nav><a href="/zion-app-network/app-network-batch50-sept26-pt.html">Guia de evidências de incidentes</a><a href="/zion-app-network/field/pt/sla-risk-forecaster.html">Risco de SLA e dimensionamento</a></nav></section>
+</main><footer><a href="/zion-app-network/projects-pt.html#p-ai-infrastructure-monitor">Explorar a rede de apps</a> · <a href="https://github.com/Zion-support/ai-infrastructure-monitor">GitHub</a></footer></body></html>

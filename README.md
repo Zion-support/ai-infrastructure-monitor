@@ -1,32 +1,20 @@
-# 🖥️ AI Infrastructure Monitor
+# AI Infrastructure Monitor — local CPU deviation check
 
-Real-time infrastructure monitoring with AI-driven anomaly detection — part of the **Zion Tech Group AI App Network** (320+ free flagship apps).
+A fictional, browser-local calculator, not real-time monitoring, metric ingestion, prediction, incident diagnosis or alert routing. Enter average CPU, current CPU and standard deviation (percentage points) for comparable periods. Z = (current − average) / standard deviation. The category uses the unrounded score: Z > 3 large upward spike; 2 < Z ≤ 3 watch; otherwise no upward flag. The displayed number is rounded to at most two decimal places; a downward deviation is not a normal-service finding. No input is stored or transferred. Verify response time, timeline and impact before any change.
 
-- 🌐 Live app: https://ziontechgroup.com/ai-infrastructure-monitor/
-- 🧭 Free Discovery (online & free, instant results emailed to you): https://ziontechgroup.com/discovery/
-- 🗂️ Network hub: https://github.com/Zion-support/zion-network · Showcase: https://ziontechgroup.com/apps/network.html
+## Native calculators and separate incident timeline guides
 
-## What it does
-Ingests server, network and cloud metrics; detects anomalies without static thresholds; correlates alerts to cut noise; forecasts saturation feeding [AI Capacity Planner](https://github.com/Zion-support/ai-capacity-planner); verifies recoverability with [AI Backup Integrity](https://github.com/Zion-support/ai-backup-integrity).
+- English: https://ziontechgroup.com/ai-infrastructure-monitor/ · https://ziontechgroup.com/zion-app-network/brief/en/incident-timeline-builder.html#task-example
+- Português: https://ziontechgroup.com/ai-infrastructure-monitor/pt/ · https://ziontechgroup.com/zion-app-network/brief/pt/incident-timeline-builder.html#task-example
+- Español: https://ziontechgroup.com/ai-infrastructure-monitor/es/ · https://ziontechgroup.com/zion-app-network/brief/es/incident-timeline-builder.html#task-example
+- Français: https://ziontechgroup.com/ai-infrastructure-monitor/fr/ · https://ziontechgroup.com/zion-app-network/brief/fr/incident-timeline-builder.html#task-example
+- Deutsch: https://ziontechgroup.com/ai-infrastructure-monitor/de/ · https://ziontechgroup.com/zion-app-network/brief/de/incident-timeline-builder.html#task-example
 
-## Key features
-- Metric/log/trace ingestion (Prometheus, CloudWatch, Azure Monitor)
-- Unsupervised anomaly detection with seasonal baselines
-- Alert correlation, incident timelines, Slack/Teams/PagerDuty routing
+## Offline regression
 
-## ITOps AI suite (Batch 72)
-| App | Focus |
-|---|---|
-| **AI Infrastructure Monitor** (this repo) | Anomaly detection for infra |
-| [AI Capacity Planner](https://github.com/Zion-support/ai-capacity-planner) | Capacity forecasting |
-| [AI Cluster Manager](https://github.com/Zion-support/ai-cluster-manager) | Kubernetes/VM fleet ops |
-| [AI Backup Integrity](https://github.com/Zion-support/ai-backup-integrity) | Backup verification |
+`node --test tests/cpu-contract.cjs`
 
-## Adjacent suites
-- **Energy & Facilities AI:** [Energy Consumption Forecaster](https://github.com/Zion-support/energy-consumption-forecaster) · [Solar ROI Optimizer](https://github.com/Zion-support/solar-roi-optimizer) · [Grid Demand Balancer](https://github.com/Zion-support/grid-demand-balancer) · [Building Efficiency Auditor](https://github.com/Zion-support/building-efficiency-auditor)
-- **HR & Workforce AI:** [Shift Scheduler AI](https://github.com/Zion-support/shift-scheduler-ai) · [Recruiting Screening AI](https://github.com/Zion-support/recruiting-screening-ai) · [Employee Sentiment Pulse](https://github.com/Zion-support/employee-sentiment-pulse) · [HR Onboarding Copilot](https://github.com/Zion-support/hr-onboarding-copilot)
+This is offline fixture QA, not production monitoring or independent review.
 
----
-- 🏠 https://ziontechgroup.com · 💰 Plans: https://ziontechgroup.com/en/plans/ · 💼 commercial@ziontechgroup.com
-
-© 2026 Zion Tech Group — MIT
+- Zion Tech Group: https://ziontechgroup.com/ · Free Discovery: https://ziontechgroup.com/discovery/
+- Source: https://github.com/Zion-support/ai-infrastructure-monitor
